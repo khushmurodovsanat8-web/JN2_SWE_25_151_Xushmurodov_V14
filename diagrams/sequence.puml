@@ -1,0 +1,25 @@
+@startuml
+actor Mijoz
+participant ":NavbatSahifasi" as UI
+participant ":NavbatXizmati" as X
+participant ":Boks" as B
+participant ":Navbat" as N
+
+Mijoz -> UI : "Keldim" tugmasini bosadi
+UI -> X : kelishniTasdiqlash(navbatId, joriyVaqt)
+X -> N : kechikishniHisoblash(joriyVaqt)
+N --> X : kechikish (daqiqa)
+
+alt kechikish <= 5 daqiqa
+    X -> B : holatniOzgartirish("band")
+    X -> N : holatniOzgartirish("boshlandi")
+    X --> UI : qabul qilindi
+    UI --> Mijoz : "Xush kelibsiz! Boksga kiring"
+else kechikish > 5 daqiqa
+    X -> N : bekorQilish()
+    X -> B : holatniOzgartirish("bo'sh")
+    X -> X : navbatniKeyingisigaOtkazish()
+    X --> UI : rad etildi (5 daqiqadan ko'p kechikdingiz)
+    UI --> Mijoz : "Kechikdingiz! Navbat keyingisiga o'tdi"
+end
+@enduml
