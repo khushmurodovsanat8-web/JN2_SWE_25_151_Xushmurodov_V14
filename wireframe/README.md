@@ -2,7 +2,7 @@
 
 Mijozning kelishini tasdiqlash oynasi (NavbatSahifasi) sxematik ko'rinishi:
 
-'''text
+`text
 +----------------------------------------------------+
 |              AVTOYUVISH NAVBAT TIZIMI              |
 +----------------------------------------------------+
@@ -20,8 +20,3 @@ Mijozning kelishini tasdiqlash oynasi (NavbatSahifasi) sxematik ko'rinishi:
 |                                                    |
 |  Holat: Kutilmoqda...                              |
 +----------------------------------------------------+
-'''
-
-### Tugma bosilganda chiqadigan xabarlar:
-* Kechikish ≤ 5 daqiqa: "Xush kelibsiz! Boksga kiring" (Boks holati: band)
-* Kechikish > 5 daqiqa: "Kechikdingiz! Navbat keyingisiga o'tdi" (Boks holati: bo'sh)
