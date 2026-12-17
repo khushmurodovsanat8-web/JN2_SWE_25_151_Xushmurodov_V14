@@ -1,0 +1,40 @@
+@startuml
+class Mijoz {
+  - id: int
+  - ism: string
+  - telefon: string
+  + navbatOlish()
+}
+
+class Avtomobil {
+  - davlatRaqami: string
+  - model: string
+  - turi: string
+}
+
+class Boks {
+  - raqam: int
+  - holat: string
+  + holatniOzgartirish(holat: string)
+}
+
+class Navbat {
+  - id: int
+  - belgilanganVaqt: datetime
+  - holat: string
+  + kechikishniHisoblash(joriyVaqt: datetime): int
+  + holatniOzgartirish(holat: string)
+  + bekorQilish()
+}
+
+class NavbatXizmati {
+  + kelishniTasdiqlash(navbatId: int, joriyVaqt: datetime)
+  + navbatniKeyingisigaOtkazish()
+}
+
+Mijoz "1" *-- "1..*" Avtomobil : ega (kompozitsiya)
+Mijoz "1" -- "0..*" Navbat : yoziladi
+Boks "1" -- "0..*" Navbat : xizmat ko'rsatadi
+NavbatXizmati ..> Navbat : boshqaradi
+NavbatXizmati ..> Boks : holatini yangilaydi
+@enduml
