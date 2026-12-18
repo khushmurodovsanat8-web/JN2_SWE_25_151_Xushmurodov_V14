@@ -3,7 +3,7 @@
 Asosiy ssenariyning 3 ta ekrani (NavbatSahifasi va natija oynalari):
 
 ### 1-ekran: Asosiy ekran (Kelishni tasdiqlash)
-`text
+```text
 +----------------------------------------------------+
 |              AVTOYUVISH NAVBAT TIZIMI              |
 +----------------------------------------------------+
